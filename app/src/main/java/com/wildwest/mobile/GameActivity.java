@@ -86,8 +86,8 @@ public class GameActivity extends Activity {
             gl.glRotatef(12,1,0,0); gl.glRotatef(yaw,0,1,0); gl.glTranslatef(-px,-2.1f,-8-pz);
             cube(gl,0,-.2f,0,35,.2f,35,.64f,.48f,.29f);
             for(int i=-6;i<=6;i+=2){cube(gl,i*.85f,0,-5, .7f,.65f,.7f,.46f,.25f,.14f);cube(gl,i*.85f,.68f,-5,.88f,.12f,.88f,.32f,.13f,.09f);cube(gl,i*.85f,1.1f,-5,.08f,.42f,.08f,.28f,.16f,.1f);}
-            cube(gl,0,.55f,0,.22f,.62f,.2f,.18f,.25f,.36f); cube(gl,0,1.05f,.02,.2f,.12f,.23f,.68f,.43f,.22f); cube(gl,0,1.18f,.02,.36f,.08f,.38f,.22f,.13f,.08f);
-            cube(gl,0,1.28f,.02,.5f,.06f,.48f,.16f,.1f,.06f);
+            cube(gl,0,.55f,0,.22f,.62f,.2f,.18f,.25f,.36f); cube(gl,0,1.05f,.02f,.2f,.12f,.23f,.68f,.43f,.22f); cube(gl,0,1.18f,.02f,.36f,.08f,.38f,.22f,.13f,.08f);
+            cube(gl,0,1.28f,.02f,.5f,.06f,.48f,.16f,.1f,.06f);
             cube(gl,5,.45f,-9,1.6f,.5f,1.4f,.5f,.3f,.16f);cube(gl,5,1.02f,-9,1.8f,.08f,1.55f,.25f,.12f,.08f); cube(gl,5+(hits%3)*.25f,.35f,-7,.22f,.35f,.22f,hits%2==0?.72f:.28f,.12f,.08f);
             // UI is rendered by touch zones; world remains deliberately low-poly for mobile.
             gl.glFinish();
